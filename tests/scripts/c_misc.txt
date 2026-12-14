@@ -1,0 +1,60 @@
+say ~C1,1] reset the user dictionary.
+say ~C1,2] full reset here.
+say ~E1,4] effect one four. ~E0] back.
+say ~E2,30] effect two. ~E3,5] effect three. ~E3,200] more. ~E0]
+say ~E2,100] ~E3,0] numbers 1 2 3. ~E0]
+say It costs $5 million dollars.
+say It costs $3 thousand, or $2.5 billion, maybe $7 hundred.
+say Pay $5K now or $10 K later.
+say Prices: $1, $1.00, $0.01, $0.50, $100.99, $1,000,000.
+say Pounds: \x9c5 million, \x9c3.50, \xa35, \x9c2 thousand.
+say Yen \x9d500 and cents 50\x9b.
+say $ 5 and $$5 and 5$ and $.
+say $5.million $5.5.5 $5. $.5
+say $12.345 $1.5 thousand $1.05 million
+say The 1st, 2nd, 3rd, 4th, 11th, 12th, 13th, 21st, 22nd, 23rd, 101st, 111th, 112th, 113th, 1000th and 100th.
+say 0th 00th 10th 20th 30th 50th 51st 52nd 53rd 99th 100th 200th 1000000th
+say 1ST 2ND 3RD 4TH 1St 2Nd
+ph 0 4000 ~p] h e l o w R l d ~t] and text
+ph 3 4000 ~p] h e l o ~t] hello
+ph 3 4000 one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million billion one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million billion one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million billion one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million billion. One two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty thirty forty fifty sixty seventy eighty ninety hundred thousand million billion one two three four five six seven eight nine ten eleven twelve.
+say ~o1,1] debug output on? ~o0]
+say ~o2,1] debug frames ~o0] off
+say ~v3] voice three ~v1] voice one ~v6] voice six ~v0] ~v7] ~v-1]
+say ~g10] pitch ~g-80] low ~g30] high ~g0]
+say ~u5] u ~u-60] ~u0]
+say ~r50] rate ~r-120] ~r200] ~r0]
+say ~e3] e ~e0] ~e-5] ~e100]
+say ~s1,5] s ~s0] ~s2]
+say ~z1,1] z1 ~z2,1] ~z3,1] ~z4,1] ~z5,1] ~z6,1] ~z7,1] ~z20,1] z ~z0]
+say ~n1,1] ~n2,1] ~n3,1] ~n4,1] ~n5,1] ~n6,1] 123 456 ~n0]
+say ~n7,3] ~n8,1] ~n9,1] ~n10,1] ~n11,1] ~n12,1] ~n13,2] ~n14,3] numbers 42 ~n0]
+say ~Q1] question mode? ~Q0] done.
+say ~?] report
+say ~//] comment ignored
+say //] not a comment
+say ~p] h e l o ~t]~p] w R l d ~t]
+say ~p] $1 $2 #3 #-2 +rd1 -fP ; ~t]
+say \x5c\x5c backslash \x5c~ tilde \x5cn
+say ~~ double tilde ~ single ~
+say a~p]b~t]c
+say 1.5E10 and 2^8 and 3E-5 and 4e+7 and 6.02E23 then 1E and 2^ and 10^-3 and 5E+.5
+say x = 3.0E-2, y = 2^-1, z = 7E 8, w = 2 ^ 3, v = 1.E5
+say -5 +5 - 5 +-5 -.5 -0.5 +0 -0 --5 ++5 5- 5+
+say temperature -40 to +40, a -1.5 change, then (-3) and [+7].
+say the cat's toy, James's car, the U.S.'s policy, the 1990's and the 1990s, A.B.C.'s, Mr. Smith's dog, it's, 'tis, the dogs' bones.
+say In the 80's, 5's and 6's, 1st's, 7S, the 12s, x's and y's, 3's company.
+say 123456789012345678901234567890 and 12345678901234567890123 and 1234567890123456789012 and 12345678901234x567890.
+say U.S.A. N.A.S.A. e.g. i.e. a.m. p.m. Ph.D. U.K.'s A.I. a.b.c.d.e.f.
+say The end. . . really... maybe.. no. . yes . . . okay.
+say tab\there, newline\nthere, return\rthere, and  double  spaces.
+say ~n5,1] 1.5E10 and 2^8 and 3E-5 and 4E+7 and 6.02E23 and 7^-2 and 1-2/3*4~5!6 ~n0]
+say ~n1,2] spell these words, HELLO there and abc ~n0] back to normal.
+say ~n1,1] spell mode one: word and Test. ~n0]
+say ~n2,1] 1,234,567 and 12,345 and 1,2,3 and 999,999,999 ~n0]
+say ~n4,1] spaces   and	tabs read out ~n0]
+say ~n8,1] codes a b c ~ @ # ~n0]
+say ~n12,1] lower Case ~n12,2] Case ~n12,3] ~n11,1] Case ~n0]
+say ~z6,1] Mr. Smith vs. Mrs. Jones in Dr. Who and St. Louis Ave. ~z0]
+say ~z1,1] ~z2,1] ~z3,1] Mr. Jr. Dr. St. No. Inc. ~z0]
+say ~z4,1] it is a test. Mr. Brown. ~z5,1] Dr. Green ~z7,1] Mt. Hood ~z20,1] ~z0]

@@ -1,0 +1,136 @@
+say ~x] new york ~p] s ' u p R -mT ~t] ~x] U.S ~p] s ' u p R ~t] ~x] world ~p] s ' u p R -rP ~t] ~x] new york ~p] t ' o m a t o -fT -fX ~t] defined.
+say tomatos hello-hello potato.
+say tomato Smith the Xyzzy is here the ice cream is here
+say super-super e.g, and hello.
+say abc, and hello-hello Xyzzy, and U.S Smith tomato, and
+say ~C1,1] dictionary cleared. tomato potato.
+say ~x] world ~p] d ' a g ~t] ~x] star ~p] d ' a g ~t] ~x] tomato ~p] t ' o m a t o ~t] ~x] dog ~p] t ' o m a t o -fO -fA ~t] ~x] hello ~p] s t ' a r ~t] defined.
+say (hello) Xyzzy, and abc. banana. Then
+say tomato. Then R2D2. the cat is here
+say R2D2 Smith dog-dog abc 5 world? abc? tomato Smith
+say stars dog. St 5 ice creams
+say ~C1,1] dictionary cleared. tomato potato.
+say ~x] banana ~p] w ' R l d -rL -fX ~t] defined.
+say St, and hello. Then dog. Then supers
+say Mrs (R2D2)
+say e.gs bananas cat?
+say super, and supers cat Smith
+say ~x] e.g ~p] s t ' a r ~t] ~x] abc ~p] t ' o m a t o ~t] ~x] world ~p] t ' o m a t o -fO ~t] ~x] moon ~p] d ' a g -fN -mT ~t] defined.
+say super 5 the new york is here
+say hellos dog, and tomato Smith moon. Then R2D2? potato Smith
+say star 5 (U.S)
+say hello 5 (banana) the Xyzzy is here ice cream-ice cream ice cream 5 tomato.
+say ~x] star ~p] t ' o m a t o ~t] ~x] hello ~p] s ' u p R ~t] ~x] star ~p] k ' a t ~t] defined.
+say R2D2. Then Mr-Mr
+say Xyzzy 5 (hello)
+say abc. Then e.g. tomatos Sts ice cream?
+say hellos hello. Then
+say ~C1,1] dictionary cleared. tomato potato.
+say ~x] abc ~p] k ' a t -fC -fD ~t] ~x] hello ~p] m ' u n ~t] ~x] star ~p] s t ' a r ~t] defined.
+say super. e.g. Then e.gs tomato, and (star)
+say dogs cat-cat (R2D2)
+say Xyzzy Smith moon? abc Smith dog Smith super?
+say (dog) banana 5 the Mr is here hello. cat, and R2D2. Then
+say ~x] dog ~p] d ' a g -fU -aN ~t] ~x] R2D2 ~p] k ' a t ~t] ~x] potato ~p] b ' a n a n a ~t] defined.
+say Mrs ice cream, and banana. R2D2?
+say moon. banana Smith world.
+say new york. Then (hello) dog Smith the moon is here tomato 5
+say potato-potato super 5 Mr, and U.S-U.S cat-cat
+say ~x] hello ~p] d ' a g -fC ~t] ~x] R2D2 ~p] w ' R l d ~t] defined.
+say ice cream-ice cream Xyzzy-Xyzzy the Xyzzy is here world Smith dog. Then
+say hello? new york, and (moon)
+say (U.S) potato. Then
+say (new york) moon? the tomato is here hello Smith potato?
+say ~x] Xyzzy ~p] h e l o -fN ~t] ~x] U.S ~p] s ' u p R -rM ~t] ~x] R2D2 ~p] m ' u n -fN ~t] ~x] U.S ~p] m ' u n -fU -fO ~t] ~x] dog ~p] b ' a n a n a ~t] defined.
+say moon-moon e.gs abc Smith world-world tomato-tomato Sts
+say potato-potato St-St
+say worlds the hello is here hello 5 R2D2-R2D2 St? super, and
+say the banana is here (abc) the U.S is here (world) abc Smith
+say ~C1,1] dictionary cleared. tomato potato.
+say ~x] banana ~p] t ' o m a t o ~t] ~x] dog ~p] h e l o ~t] ~x] tomato ~p] b ' a n a n a -rM -fX ~t] defined.
+say e.g. Then worlds moon-moon U.S Smith tomato?
+say U.S? cats dog-dog dog-dog dog-dog
+say ice creams super 5 (cat) (Xyzzy) dog Smith world Smith
+say banana Smith moon. Then world?
+say ~x] new york ~p] h e l o ~t] ~x] St ~p] t ' o m a t o ~t] ~x] dog ~p] s t ' a r -cD -fN ~t] ~x] Xyzzy ~p] m ' u n ~t] defined.
+say the world is here potato.
+say U.Ss e.gs dog 5 world 5 cat Smith star 5
+say potatos R2D2 5
+say Xyzzy. Then R2D2?
+say ~x] Mr ~p] d ' a g ~t] ~x] Mr ~p] t ' o m a t o ~t] ~x] dog ~p] h e l o -fP -fO ~t] ~x] dog ~p] s t ' a r ~t] ~x] world ~p] m ' u n ~t] defined.
+say St. Then dogs ice cream-ice cream (moon)
+say cat. Then banana? (new york) (abc)
+say dog? hello 5 (star)
+say tomato. Then (potato) moon Smith Xyzzy, and St Smith
+say ~x] hello ~p] d ' a g -cD ~t] ~x] St ~p] s t ' a r ~t] ~x] world ~p] s t ' a r ~t] ~x] super ~p] b ' a n a n a -fN -cP ~t] ~x] dog ~p] d ' a g ~t] defined.
+say moon, and Xyzzy, and
+say U.S-U.S U.S? worlds the hello is here potato-potato cat?
+say the cat is here the new york is here potatos e.g? star?
+say star? (U.S) e.g, and new york, and star, and tomato.
+say ~x] potato ~p] h e l o -cP -aN ~t] ~x] St ~p] t ' o m a t o -rM ~t] ~x] abc ~p] s ' u p R -cP ~t] ~x] U.S ~p] p ' o t a t o -rM ~t] ~x] world ~p] t ' o m a t o -cD -rU ~t] defined.
+say (U.S) world 5
+say the banana is here R2D2? moons abcs
+say banana-banana banana, and e.g Smith U.S. Then
+say Mr-Mr moon, and ice creams dogs
+say ~x] dog ~p] w ' R l d ~t] ~x] potato ~p] t ' o m a t o ~t] defined.
+say abc, and potato. super. Then moon-moon
+say cat. Then super-super
+say the e.g is here (dog) (Xyzzy) the banana is here
+say R2D2. Then dogs
+say ~x] moon ~p] d ' a g ~t] ~x] Mr ~p] h e l o -fD -mT ~t] ~x] abc ~p] k ' a t ~t] ~x] R2D2 ~p] k ' a t ~t] defined.
+say abc. Then ice creams the R2D2 is here tomato, and star. Then hello Smith
+say the Xyzzy is here banana, and Mr Smith (Mr)
+say (R2D2) moons
+say star-star the Xyzzy is here St Smith super-super Mr. Then
+say ~x] Mr ~p] d ' a g -fW ~t] defined.
+say new york? ice cream 5 cats hello 5
+say tomato, and U.S Smith new york. ice cream 5 tomato, and
+say ice cream. Then star-star hello-hello (hello) world, and
+say tomato. Then world 5 super? e.g Smith
+say ~x] St ~p] k ' a t -fU -mA ~t] ~x] e.g ~p] s ' u p R ~t] ~x] potato ~p] d ' a g -fO ~t] ~x] hello ~p] s ' u p R ~t] defined.
+say (tomato) abc. Then banana? cat Smith cat? (dog)
+say U.S? moon, and e.g. world, and banana, and
+say R2D2. ice cream. the potato is here
+say dog. Then Mr 5 ice cream Smith e.g Smith
+say ~x] cat ~p] b ' a n a n a -aC ~t] ~x] new york ~p] m ' u n -fS -fO ~t] ~x] Xyzzy ~p] m ' u n ~t] ~x] e.g ~p] w ' R l d -rU ~t] defined.
+say U.S? moon-moon super.
+say the Mr is here the super is here
+say cats cat? (banana) U.S, and moon 5
+say potato-potato ice cream 5 tomato 5 banana Smith hello 5 (moon)
+say ~C1,1] dictionary cleared. tomato potato.
+say ~x] R2D2 ~p] p ' o t a t o -rU ~t] ~x] abc ~p] w ' R l d ~t] ~x] R2D2 ~p] w ' R l d ~t] ~x] new york ~p] d ' a g -aC ~t] defined.
+say St, and new york. Then R2D2, and Mr. Then
+say world 5 R2D2?
+say the tomato is here e.g?
+say ice cream, and R2D2. Then dog.
+say ~x] St ~p] m ' u n -fO -fD ~t] ~x] hello ~p] b ' a n a n a ~t] ~x] dog ~p] d ' a g ~t] defined.
+say moon, and e.gs (R2D2) hello?
+say world 5 cat 5
+say St Smith R2D2. hellos
+say potato Smith world 5
+say ~x] hello ~p] k ' a t -fT ~t] ~x] dog ~p] h e l o -aN -fA ~t] ~x] tomato ~p] d ' a g -fU ~t] ~x] U.S ~p] t ' o m a t o -rU -aN ~t] defined.
+say the world is here St-St U.S Smith (star)
+say cats new york, and
+say super-super (U.S) banana-banana dogs
+say ice cream Smith dog. banana. Then e.g Smith abcs (Xyzzy)
+say ~C1,1] dictionary cleared. tomato potato.
+say ~x] moon ~p] s ' u p R ~t] ~x] R2D2 ~p] h e l o ~t] ~x] ice cream ~p] m ' u n ~t] defined.
+say cat, and (banana) tomato. Then Mr, and ice cream Smith (cat)
+say new yorks R2D2. Then St.
+say star 5 ice cream? cat.
+say R2D2? banana. St-St
+say ~C1,1] dictionary cleared. tomato potato.
+say ~x] St ~p] h e l o -rC ~t] ~x] super ~p] s t ' a r -fT ~t] ~x] potato ~p] h e l o -fX -cD ~t] ~x] e.g ~p] k ' a t -aC -fS ~t] ~x] R2D2 ~p] d ' a g -fW ~t] defined.
+say Xyzzy-Xyzzy U.S-U.S
+say tomato? (potato) abc, and Xyzzy? ice cream, and
+say world Smith the super is here
+say potato? the world is here super-super star-star super? Mr. Then
+say ~x] cat ~p] w ' R l d -rP ~t] ~x] world ~p] m ' u n ~t] ~x] world ~p] m ' u n -aC ~t] ~x] super ~p] b ' a n a n a ~t] ~x] Xyzzy ~p] h e l o ~t] defined.
+say the U.S is here banana? (ice cream) potato Smith tomato, and
+say (star) (e.g) e.g 5 dog Smith potato, and
+say (Mr) the tomato is here new york 5
+say super-super potato Smith star. Then
+say ~x] foo ~p] f u -rM ~t] ~x] bar ~p] b a r -fO ~t] foo. Foo bar 5 bar. foo, -foo bar
+say ~?] status report
+ued 400 tomato|tomato
+ued 400 Mr|mister
